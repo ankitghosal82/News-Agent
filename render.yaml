@@ -15,7 +15,7 @@ services:
       - key: SESSION_SECRET
         generateValue: true
       - key: CORS_ORIGINS
-        value: https://fieldnotes-news-agent.onrender.com
+        value: https://fieldnotes-news-agent-dayg.onrender.com
       - key: FETCH_SOURCE_PAGES
         value: true
 
@@ -26,7 +26,7 @@ services:
     staticPublishPath: ./frontend/dist
     envVars:
       - key: VITE_API_BASE_URL
-        value: https://fieldnotes-news-agent-api.onrender.com/api/v1
+        value: https://fieldnotes-news-agent-api-dayg.onrender.com/api/v1
     routes:
       - type: rewrite
         source: /*
