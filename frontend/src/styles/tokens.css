@@ -1,0 +1,105 @@
+/* ==========================================================================
+   DispatchOS Design Tokens — "Archival Broadsheet" (Light) & "Late Edition" (Dark)
+   ========================================================================== */
+
+:root {
+  /* Palette — Light (Archival Broadsheet) */
+  --bg-canvas: #F8F5EE;
+  --bg-paper: #FFFFFF;
+  --bg-subtle: #F1ECE2;
+  --bg-elevated: #FFFDF8;
+  --bg-hover: #ECE6DA;
+
+  --ink-primary: #141413;
+  --ink-secondary: #3D3B37;
+  --ink-muted: #66635C;
+  --ink-faint: #8C887F;
+
+  --rule-strong: #141413;
+  --rule-medium: rgba(20, 20, 19, 0.22);
+  --rule-hairline: rgba(20, 20, 19, 0.11);
+
+  /* Curated Newsroom Accents */
+  --accent-crimson: #B83227;
+  --accent-crimson-hover: #97261D;
+  --accent-crimson-soft: rgba(184, 50, 39, 0.09);
+
+  --accent-teal: #1E5B6B;
+  --accent-teal-soft: rgba(30, 91, 107, 0.10);
+
+  --accent-forest: #246A46;
+  --accent-forest-soft: rgba(36, 106, 70, 0.10);
+
+  --accent-ochre: #9A6B16;
+  --accent-ochre-soft: rgba(154, 107, 22, 0.12);
+
+  /* Diff highlights */
+  --diff-add-bg: rgba(36, 106, 70, 0.14);
+  --diff-add-ink: #17492F;
+  --diff-del-bg: rgba(184, 50, 39, 0.13);
+  --diff-del-ink: #8C2118;
+
+  /* Typography */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Shadows — restrained print elevation */
+  --shadow-xs: 0 1px 2px rgba(20, 20, 19, 0.05);
+  --shadow-sm: 0 4px 14px rgba(20, 20, 19, 0.06);
+  --shadow-md: 0 12px 34px rgba(20, 20, 19, 0.10);
+
+  /* Spacing & radii */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --max-shell: 1420px;
+  --masthead-h: 64px;
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-med: 260ms;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #111110;
+  --bg-paper: #191917;
+  --bg-subtle: #22221F;
+  --bg-elevated: #1E1E1B;
+  --bg-hover: #2A2A26;
+
+  --ink-primary: #F3EFE7;
+  --ink-secondary: #D4CFC5;
+  --ink-muted: #9D988E;
+  --ink-faint: #736E66;
+
+  --rule-strong: #E6E1D7;
+  --rule-medium: rgba(243, 239, 231, 0.22);
+  --rule-hairline: rgba(243, 239, 231, 0.11);
+
+  --accent-crimson: #E0574B;
+  --accent-crimson-hover: #EC6B60;
+  --accent-crimson-soft: rgba(224, 87, 75, 0.16);
+
+  --accent-teal: #58B0C2;
+  --accent-teal-soft: rgba(88, 176, 194, 0.14);
+
+  --accent-forest: #57B582;
+  --accent-forest-soft: rgba(87, 181, 130, 0.14);
+
+  --accent-ochre: #DDA844;
+  --accent-ochre-soft: rgba(221, 168, 68, 0.15);
+
+  --diff-add-bg: rgba(87, 181, 130, 0.20);
+  --diff-add-ink: #8EE0B2;
+  --diff-del-bg: rgba(224, 87, 75, 0.20);
+  --diff-del-ink: #F59A92;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.42);
+  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.56);
+}

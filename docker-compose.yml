@@ -1,0 +1,19 @@
+services:
+  dispatchos:
+    build: .
+    container_name: dispatchos-newsroom
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - APP_ENV=production
+      - DATABASE_PATH=/app/backend/data/newsroom.db
+      - AUDIO_CACHE_DIR=/app/backend/data/audio
+    volumes:
+      - dispatchos_data:/app/backend/data
+    restart: unless-stopped
+
+volumes:
+  dispatchos_data:
